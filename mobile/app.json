@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "MindTrack AI",
+    "slug": "mindtrack-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/mindtrack-icon.png",
+    "scheme": "mindtrackai",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mindtrackai.app",
+      "icon": "./assets/images/mindtrack-icon.png"
+    },
+    "android": {
+      "package": "com.mindtrackai.app",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#3A0F34",
+        "foregroundImage": "./assets/images/mindtrack-adaptive-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/mindtrack-playstore-512.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#3A0F34",
+          "image": "./assets/images/mindtrack-splash-icon.png",
+          "imageWidth": 160
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/mindtrack-notification-icon.png",
+          "color": "#EAAA00",
+          "defaultChannel": "mindtrack-reminders"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "tagline": "Understand Your Day. Understand Yourself."
+    }
+  }
+}
